@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+docs/node_modules/
+
+# Next.js
+appointment-booking-app/.next/
+appointment-booking-app/out/
+
+# Environment & secrets
+.env
+.env.local
+.env*.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# SQL backups (local paths)
+C:/Backups/
